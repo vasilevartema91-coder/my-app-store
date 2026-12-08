@@ -1,15 +1,1 @@
-[
-  {
-    "id": "app_1796743992740",
-    "name": "Тест VR",
-    "version": "1.0",
-    "size": "6.2 МБ",
-    "description": "Первое официальное приложение в магазине приложений",
-    "author": "Официальный",
-    "author_id": "user_1796743751072_6zwrav",
-    "apk_url": "https://raw.githubusercontent.com/vasilevartema91-coder/my-app-store/main/apks/app_1796743992740.apk",
-    "screenshots": [
-      "https://raw.githubusercontent.com/vasilevartema91-coder/my-app-store/main/screenshots/app_1796743992740_0.jpg"
-    ]
-  }
-]
+[]
