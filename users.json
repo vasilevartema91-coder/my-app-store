@@ -4,5 +4,11 @@
     "name": "Офицальный",
     "passHash": "5be3eb9ac328096fce7228fe1b20d3747a58484678b0b96f87055d624e8e3585",
     "createdAt": "2026-12-26T14:24:59.458Z"
+  },
+  {
+    "id": "dev_1798297125168_tjhtf",
+    "name": "Официальный",
+    "passHash": "65d6feded78598fa05509e690b507e1c8a3f29d7d4f0a2b1bbdd44079fe37482",
+    "createdAt": "2026-12-26T14:58:45.168Z"
   }
 ]
