@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "app_1798297378011",
+    "name": "Cardboard",
+    "version": "1.0",
+    "size": "10.6 МБ (ZIP 9.7 МБ)",
+    "description": "Откройте для себя мир виртуальной реальности с помощью Google Cardboard. Скачайте приложение Cardboard, и вы сможете настроить свои VR-очки, найти подходящие приложения, посмотреть видео и многое другое.",
+    "author": "Официальный",
+    "author_id": "dev_1798297125168_tjhtf",
+    "icon": "https://raw.githubusercontent.com/vasilevartema91-coder/my-app-store/main/icons/app_1798297378011_1798297378011.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vasilevartema91-coder/my-app-store/main/screenshots/app_1798297378011/1798297378011_1.webp"
+    ],
+    "apk_url": "https://raw.githubusercontent.com/vasilevartema91-coder/my-app-store/main/apks/app_1798297378011_1798297378011.zip",
+    "apk_repo_path": "apks/app_1798297378011_1798297378011.zip",
+    "is_zipped": true,
+    "apk_filename": "com.google.samples.apps.cardboarddemo_261209201.apk",
+    "updated_at": "2026-12-26T15:03:12.734Z"
+  }
+]
